@@ -12,6 +12,7 @@ import java.util.*
 
 class MainActivity : AppCompatActivity() {
 
+
     private lateinit var dbHelper: FarmaciaDbHelper
 
     private lateinit var tvBadgeStockBajo: TextView
@@ -51,6 +52,8 @@ class MainActivity : AppCompatActivity() {
             startActivity(Intent(this, Alertas::class.java))
         }
     }
+
+
 
     override fun onResume() {
         super.onResume()

@@ -11,14 +11,14 @@
 
     <ImageView
         android:id="@+id/miImagen"
-        android:layout_width="306dp"
-        android:layout_height="276dp"
-        android:src="@drawable/img_1"/>
+        android:layout_width="291dp"
+        android:layout_height="272dp"
+        android:src="@drawable/img_1" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="!BIENVENIDO¡"
+        android:text="BIENVENIDO!"
         android:textColor="#757575"
         android:textSize="16sp"
         android:layout_marginBottom="40dp"/>
@@ -65,7 +65,7 @@
         android:id="@+id/btnIngresar"
         android:layout_width="match_parent"
         android:layout_height="56dp"
-        android:hint="Contrasena"
+        android:hint="Ingresar"
         android:textSize="16sp"
         android:backgroundTint="#008577"
         android:textColor="#FFFFFF"

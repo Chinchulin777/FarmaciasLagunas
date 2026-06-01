@@ -1,5 +1,6 @@
 package com.example.farmacialagunas
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.Toast
@@ -48,7 +49,8 @@ class LoginActivity2 : AppCompatActivity() {
 
             if (usuarioInput == usuarioPrueba && passwordInput == passwordPrueba) {
                 Toast.makeText(this, "¡Bienvenido al sistema!", Toast.LENGTH_SHORT).show()
-                // Aquí se puede agregar la navegación al menú principal en el futuro
+                val intent = Intent(this, MainActivity::class.java)
+                startActivity(intent)
             } else {
                 Toast.makeText(this, "Usuario o contraseña incorrectos", Toast.LENGTH_LONG).show()
             }
