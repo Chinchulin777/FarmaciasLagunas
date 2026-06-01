@@ -51,6 +51,24 @@ class EntradaSalida : AppCompatActivity() {
         val adapterMedicamentos = ArrayAdapter(this, android.R.layout.simple_dropdown_item_1line, listaMedicamentos)
         etMedicamento.setAdapter(adapterMedicamentos)
 
+        // --- NUEVA CONFIGURACIÓN PARA EL AUTOCOMPLETE ---
+        // 1. Mostrar sugerencias desde la primera letra escrita
+        etMedicamento.threshold = 1
+
+        // 2. Mostrar la lista completa inmediatamente al tocar la caja de texto
+        etMedicamento.setOnClickListener {
+            if (listaMedicamentos.isNotEmpty()) {
+                etMedicamento.showDropDown()
+            }
+        }
+
+        // 3. Mostrar la lista si el usuario navega hacia el campo usando el botón de "Siguiente" del teclado
+        etMedicamento.setOnFocusChangeListener { _, hasFocus ->
+            if (hasFocus && listaMedicamentos.isNotEmpty()) {
+                etMedicamento.showDropDown()
+            }
+        }
+
         // 3. ACCIONES PARA BOTONES DE RETROCESO
         btnVolver.setOnClickListener { finish() }
         btnCancelar.setOnClickListener { finish() }
